@@ -1,0 +1,13 @@
+<div ng-app="a" ng-view></div>
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-route.min.js"></script>
+<script>
+angular.module('a',['ngRoute'])
+.config(function($routeProvider){
+  $routeProvider
+    .when('/', { template:'Hi' })
+    .otherwise({ redirectTo:'/' });
+});
+</script>
+
+
